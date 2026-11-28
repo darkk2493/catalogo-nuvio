@@ -1,0 +1,1950 @@
+﻿{
+    "metas":  [
+                  {
+                      "id":  "tt0161952",
+                      "type":  "series",
+                      "name":  "Os Cavaleiros do Zodíaco",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0161952/img",
+                      "releaseInfo":  "1986"
+                  },
+                  {
+                      "id":  "tt0184109",
+                      "type":  "series",
+                      "name":  "Fly, o Pequeno Guerreiro",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0184109/img",
+                      "releaseInfo":  "1991"
+                  },
+                  {
+                      "id":  "tt1055136",
+                      "type":  "series",
+                      "name":  "Speed Racer: Nova Geração",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1055136/img",
+                      "releaseInfo":  "2008"
+                  },
+                  {
+                      "id":  "tt0185133",
+                      "type":  "series",
+                      "name":  "Yu Yu Hakusho",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0185133/img",
+                      "releaseInfo":  "1992"
+                  },
+                  {
+                      "id":  "tt3069742",
+                      "type":  "series",
+                      "name":  "Super Campeões: Rumo ao Sonho",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3069742/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt1196478",
+                      "type":  "series",
+                      "name":  "Don Drácula",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1196478/img",
+                      "releaseInfo":  "1982"
+                  },
+                  {
+                      "id":  "tt30291774",
+                      "type":  "series",
+                      "name":  "Tenchi Muyo!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt30291774/img",
+                      "releaseInfo":  "1995"
+                  },
+                  {
+                      "id":  "tt11189300",
+                      "type":  "series",
+                      "name":  "Bucky",
+                      "poster":  "https://images.metahub.space/poster/medium/tt11189300/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt0121220",
+                      "type":  "series",
+                      "name":  "Dragon Ball Z",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0121220/img",
+                      "releaseInfo":  "1989"
+                  },
+                  {
+                      "id":  "tt0140644",
+                      "type":  "series",
+                      "name":  "Patrulha Estelar",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0140644/img",
+                      "releaseInfo":  "1974"
+                  },
+                  {
+                      "id":  "tt0121655",
+                      "type":  "series",
+                      "name":  "A Princesa e o Cavaleiro",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0121655/img",
+                      "releaseInfo":  "1967"
+                  },
+                  {
+                      "id":  "tt0294023",
+                      "type":  "series",
+                      "name":  "Super Campeões",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0294023/img",
+                      "releaseInfo":  "1983"
+                  },
+                  {
+                      "id":  "tt0433740",
+                      "type":  "series",
+                      "name":  "Shurato",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0433740/img",
+                      "releaseInfo":  "1989"
+                  },
+                  {
+                      "id":  "tt4346362",
+                      "type":  "series",
+                      "name":  "Heidi",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4346362/img",
+                      "releaseInfo":  "2015"
+                  },
+                  {
+                      "id":  "tt0296319",
+                      "type":  "series",
+                      "name":  "Super Campeões",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0296319/img",
+                      "releaseInfo":  "1994"
+                  },
+                  {
+                      "id":  "tt0218775",
+                      "type":  "series",
+                      "name":  "Monster Rancher",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0218775/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt0293994",
+                      "type":  "series",
+                      "name":  "Zillion",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0293994/img",
+                      "releaseInfo":  "1987"
+                  },
+                  {
+                      "id":  "tt0421354",
+                      "type":  "series",
+                      "name":  "O Pirata do Espaço",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0421354/img",
+                      "releaseInfo":  "1976"
+                  },
+                  {
+                      "id":  "tt0112940",
+                      "type":  "series",
+                      "name":  "El Hazard: The World Magnificent",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0112940/img",
+                      "releaseInfo":  "1995"
+                  },
+                  {
+                      "id":  "tt0144069",
+                      "type":  "series",
+                      "name":  "Street Fighter II: Victory",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0144069/img",
+                      "releaseInfo":  "1995"
+                  },
+                  {
+                      "id":  "tt0069576",
+                      "type":  "series",
+                      "name":  "Doraemon",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0069576/img",
+                      "releaseInfo":  "1979"
+                  },
+                  {
+                      "id":  "tt0139774",
+                      "type":  "series",
+                      "name":  "Dragon Ball GT",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0139774/img",
+                      "releaseInfo":  "1996"
+                  },
+                  {
+                      "id":  "tt0159933",
+                      "type":  "series",
+                      "name":  "Samurai Warriors",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0159933/img",
+                      "releaseInfo":  "1988"
+                  },
+                  {
+                      "id":  "tt0112057",
+                      "type":  "series",
+                      "name":  "Guerreiras Mágicas de Rayearth",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0112057/img",
+                      "releaseInfo":  "1994"
+                  },
+                  {
+                      "id":  "tt0103369",
+                      "type":  "series",
+                      "name":  "Sailor Moon",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0103369/img",
+                      "releaseInfo":  "1992"
+                  },
+                  {
+                      "id":  "tt0112166",
+                      "type":  "series",
+                      "name":  "Slayers",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0112166/img",
+                      "releaseInfo":  "1995"
+                  },
+                  {
+                      "id":  "tt0293741",
+                      "type":  "series",
+                      "name":  "Shinzo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0293741/img",
+                      "releaseInfo":  "2000"
+                  },
+                  {
+                      "id":  "tt0238782",
+                      "type":  "series",
+                      "name":  "Flint, o Detetive do Tempo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0238782/img",
+                      "releaseInfo":  "1998"
+                  },
+                  {
+                      "id":  "tt3620568",
+                      "type":  "series",
+                      "name":  "Corrector Yui",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3620568/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt0295080",
+                      "type":  "series",
+                      "name":  "Digimon Tamers",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0295080/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0168366",
+                      "type":  "series",
+                      "name":  "Pokémon",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0168366/img",
+                      "releaseInfo":  "1997"
+                  },
+                  {
+                      "id":  "tt0182629",
+                      "type":  "series",
+                      "name":  "Samurai X",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0182629/img",
+                      "releaseInfo":  "1996"
+                  },
+                  {
+                      "id":  "tt0210418",
+                      "type":  "series",
+                      "name":  "Digimon",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0210418/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt1138300",
+                      "type":  "series",
+                      "name":  "Digimon Data Squad",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1138300/img",
+                      "releaseInfo":  "2006"
+                  },
+                  {
+                      "id":  "tt0247902",
+                      "type":  "series",
+                      "name":  "Yu-Gi-Oh!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0247902/img",
+                      "releaseInfo":  "2000"
+                  },
+                  {
+                      "id":  "tt0316975",
+                      "type":  "series",
+                      "name":  "Digimon Frontier",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0316975/img",
+                      "releaseInfo":  "2002"
+                  },
+                  {
+                      "id":  "tt0290223",
+                      "type":  "series",
+                      "name":  "InuYasha",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0290223/img",
+                      "releaseInfo":  "2000"
+                  },
+                  {
+                      "id":  "tt0293731",
+                      "type":  "series",
+                      "name":  "Medabots",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0293731/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt0493334",
+                      "type":  "series",
+                      "name":  "Yu-Gi-Oh! GX",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0493334/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt0328733",
+                      "type":  "series",
+                      "name":  "Beyblade",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0328733/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0221735",
+                      "type":  "series",
+                      "name":  "Cardcaptor Sakura",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0221735/img",
+                      "releaseInfo":  "1998"
+                  },
+                  {
+                      "id":  "tt0318895",
+                      "type":  "series",
+                      "name":  "Hamtaro",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0318895/img",
+                      "releaseInfo":  "2000"
+                  },
+                  {
+                      "id":  "tt0455295",
+                      "type":  "series",
+                      "name":  "Zatch Bell!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0455295/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt0213338",
+                      "type":  "series",
+                      "name":  "Cowboy Bebop",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0213338/img",
+                      "releaseInfo":  "1998"
+                  },
+                  {
+                      "id":  "tt0112159",
+                      "type":  "series",
+                      "name":  "Neon Genesis Evangelion",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0112159/img",
+                      "releaseInfo":  "1995"
+                  },
+                  {
+                      "id":  "tt1355642",
+                      "type":  "series",
+                      "name":  "Fullmetal Alchemist: Brotherhood",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1355642/img",
+                      "releaseInfo":  "2009"
+                  },
+                  {
+                      "id":  "tt0251439",
+                      "type":  "series",
+                      "name":  "Trigun",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0251439/img",
+                      "releaseInfo":  "1998"
+                  },
+                  {
+                      "id":  "tt0325547",
+                      "type":  "series",
+                      "name":  "Hellsing",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0325547/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0429363",
+                      "type":  "series",
+                      "name":  "Get Backers",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0429363/img",
+                      "releaseInfo":  "2002"
+                  },
+                  {
+                      "id":  "tt0434685",
+                      "type":  "series",
+                      "name":  "Gantz",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0434685/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt0482855",
+                      "type":  "series",
+                      "name":  "Blood+",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0482855/img",
+                      "releaseInfo":  "2005"
+                  },
+                  {
+                      "id":  "tt0367439",
+                      "type":  "series",
+                      "name":  "Wolf\u0027s Rain",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0367439/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt0856348",
+                      "type":  "series",
+                      "name":  "Basilisk",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0856348/img",
+                      "releaseInfo":  "2005"
+                  },
+                  {
+                      "id":  "tt0307427",
+                      "type":  "series",
+                      "name":  "s.CRY.ed",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0307427/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0373605",
+                      "type":  "series",
+                      "name":  "Saikano",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0373605/img",
+                      "releaseInfo":  "2002"
+                  },
+                  {
+                      "id":  "tt0368197",
+                      "type":  "series",
+                      "name":  "R.O.D: Read or Die",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0368197/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0211605",
+                      "type":  "series",
+                      "name":  "Garotas Marionetes J",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0211605/img",
+                      "releaseInfo":  "1996"
+                  },
+                  {
+                      "id":  "tt0175385",
+                      "type":  "series",
+                      "name":  "Bubblegum Crisis Tokyo 2040",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0175385/img",
+                      "releaseInfo":  "1998"
+                  },
+                  {
+                      "id":  "tt0500092",
+                      "type":  "series",
+                      "name":  "Serial Experiments Lain",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0500092/img",
+                      "releaseInfo":  "1998"
+                  },
+                  {
+                      "id":  "tt0346220",
+                      "type":  "series",
+                      "name":  "Burn-Up! Excess",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0346220/img",
+                      "releaseInfo":  "1997"
+                  },
+                  {
+                      "id":  "tt0224528",
+                      "type":  "series",
+                      "name":  "Soul Hunter",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0224528/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt0278926",
+                      "type":  "series",
+                      "name":  "青の６号",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0278926/img",
+                      "releaseInfo":  "1998"
+                  },
+                  {
+                      "id":  "tt0372650",
+                      "type":  "series",
+                      "name":  "Cyborg 009: The Cyborg Soldier",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0372650/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0056739",
+                      "type":  "series",
+                      "name":  "Astro Boy",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0056739/img",
+                      "releaseInfo":  "1963"
+                  },
+                  {
+                      "id":  "tt0367413",
+                      "type":  "series",
+                      "name":  "Sonic X",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0367413/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt4909124",
+                      "type":  "series",
+                      "name":  "MegaMan NT Warrior",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4909124/img",
+                      "releaseInfo":  "2002"
+                  },
+                  {
+                      "id":  "tt3544772",
+                      "type":  "series",
+                      "name":  "Kirby Buckets",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3544772/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt0367409",
+                      "type":  "series",
+                      "name":  "Shaman King",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0367409/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0096686",
+                      "type":  "series",
+                      "name":  "Ranma ½",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0096686/img",
+                      "releaseInfo":  "1989"
+                  },
+                  {
+                      "id":  "tt0279570",
+                      "type":  "series",
+                      "name":  "Love Hina",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0279570/img",
+                      "releaseInfo":  "2000"
+                  },
+                  {
+                      "id":  "tt0388629",
+                      "type":  "series",
+                      "name":  "One Piece",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0388629/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt0434665",
+                      "type":  "series",
+                      "name":  "Bleach",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0434665/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt2724814",
+                      "type":  "series",
+                      "name":  "A Abelha Maya",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2724814/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt0409591",
+                      "type":  "series",
+                      "name":  "Naruto",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0409591/img",
+                      "releaseInfo":  "2002"
+                  },
+                  {
+                      "id":  "tt0115086",
+                      "type":  "series",
+                      "name":  "As Aventuras de Sinbad",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0115086/img",
+                      "releaseInfo":  "1996"
+                  },
+                  {
+                      "id":  "tt2795864",
+                      "type":  "series",
+                      "name":  "As Novas Aventuras de Peter Pan",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2795864/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt1865800",
+                      "type":  "series",
+                      "name":  "O Pequeno Príncipe",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1865800/img",
+                      "releaseInfo":  "2010"
+                  },
+                  {
+                      "id":  "tt0168341",
+                      "type":  "series",
+                      "name":  "A Família Robinson",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0168341/img",
+                      "releaseInfo":  "1981"
+                  },
+                  {
+                      "id":  "tt0058814",
+                      "type":  "series",
+                      "name":  "Honey West",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0058814/img",
+                      "releaseInfo":  "1965"
+                  },
+                  {
+                      "id":  "tt0194624",
+                      "type":  "series",
+                      "name":  "Strangers with Candy",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0194624/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt0083780",
+                      "type":  "series",
+                      "name":  "D\u0027Artagnan e os Três Mosqueteiros",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0083780/img",
+                      "releaseInfo":  "1981"
+                  },
+                  {
+                      "id":  "tt4926606",
+                      "type":  "series",
+                      "name":  "Marte - O Menino Biônico",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4926606/img",
+                      "releaseInfo":  "1977"
+                  },
+                  {
+                      "id":  "tt0077013",
+                      "type":  "series",
+                      "name":  "Conan: O Menino do Futuro",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0077013/img",
+                      "releaseInfo":  "1978"
+                  },
+                  {
+                      "id":  "tt1661629",
+                      "type":  "series",
+                      "name":  "Super Dínamo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1661629/img",
+                      "releaseInfo":  "1967"
+                  },
+                  {
+                      "id":  "tt0173577",
+                      "type":  "series",
+                      "name":  "Moby Dick e o Poderoso Mightor",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0173577/img",
+                      "releaseInfo":  "1967"
+                  },
+                  {
+                      "id":  "tt0108966",
+                      "type":  "series",
+                      "name":  "Super Pig",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0108966/img",
+                      "releaseInfo":  "1994"
+                  },
+                  {
+                      "id":  "tt9527662",
+                      "type":  "series",
+                      "name":  "Bakugan: Guerreiros da Batalha",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9527662/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt1524993",
+                      "type":  "series",
+                      "name":  "Dinossauro Rei",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1524993/img",
+                      "releaseInfo":  "2007"
+                  },
+                  {
+                      "id":  "tt0433289",
+                      "type":  "series",
+                      "name":  "F-ZERO ファルコン伝説",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0433289/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt0341765",
+                      "type":  "series",
+                      "name":  "Fighting Foodons",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0341765/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0341985",
+                      "type":  "series",
+                      "name":  "Músculo Total",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0341985/img",
+                      "releaseInfo":  "2002"
+                  },
+                  {
+                      "id":  "tt0329938",
+                      "type":  "series",
+                      "name":  "Transformers: Armada",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0329938/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt0472252",
+                      "type":  "series",
+                      "name":  "トランスフォーマー ギャラクシーフォース",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0472252/img",
+                      "releaseInfo":  "2005"
+                  },
+                  {
+                      "id":  "tt0388650",
+                      "type":  "series",
+                      "name":  "トランスフォーマー スーパーリンク",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0388650/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt3604232",
+                      "type":  "series",
+                      "name":  "Transformers Robots In Disguise",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3604232/img",
+                      "releaseInfo":  "2015"
+                  },
+                  {
+                      "id":  "tt0464782",
+                      "type":  "series",
+                      "name":  "Viewtiful Joe",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0464782/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt0328788",
+                      "type":  "series",
+                      "name":  "Power Stone",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0328788/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt0791163",
+                      "type":  "series",
+                      "name":  "Trinity Blood",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0791163/img",
+                      "releaseInfo":  "2005"
+                  },
+                  {
+                      "id":  "tt0309226",
+                      "type":  "series",
+                      "name":  "Vandread",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0309226/img",
+                      "releaseInfo":  "2000"
+                  },
+                  {
+                      "id":  "tt0373625",
+                      "type":  "series",
+                      "name":  "Submarine Super 99",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0373625/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt0414763",
+                      "type":  "series",
+                      "name":  "Rave Master",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0414763/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt1085074",
+                      "type":  "series",
+                      "name":  "Black Cat",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1085074/img",
+                      "releaseInfo":  "2005"
+                  },
+                  {
+                      "id":  "tt0435961",
+                      "type":  "series",
+                      "name":  "Gungrave",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0435961/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt0390733",
+                      "type":  "series",
+                      "name":  "Last Exile",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0390733/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt0434670",
+                      "type":  "series",
+                      "name":  "Chrno Crusade",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0434670/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt0482424",
+                      "type":  "series",
+                      "name":  "Samurai 7",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0482424/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt0805960",
+                      "type":  "series",
+                      "name":  "Speed Grapher",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0805960/img",
+                      "releaseInfo":  "2005"
+                  },
+                  {
+                      "id":  "tt0807832",
+                      "type":  "series",
+                      "name":  "MUSHI-SHI",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0807832/img",
+                      "releaseInfo":  "2005"
+                  },
+                  {
+                      "id":  "tt0765491",
+                      "type":  "series",
+                      "name":  "Eureka Seven",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0765491/img",
+                      "releaseInfo":  "2005"
+                  },
+                  {
+                      "id":  "tt0791205",
+                      "type":  "series",
+                      "name":  "Ergo Proxy",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0791205/img",
+                      "releaseInfo":  "2006"
+                  },
+                  {
+                      "id":  "tt0877057",
+                      "type":  "series",
+                      "name":  "Death Note",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0877057/img",
+                      "releaseInfo":  "2006"
+                  },
+                  {
+                      "id":  "tt0805448",
+                      "type":  "series",
+                      "name":  "Os Cavaleiros do Zodíaco: A Saga de Hades",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0805448/img",
+                      "releaseInfo":  "2002"
+                  },
+                  {
+                      "id":  "tt2152368",
+                      "type":  "series",
+                      "name":  "Os Cavaleiros do Zodíaco: The Lost Canvas",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2152368/img",
+                      "releaseInfo":  "2009"
+                  },
+                  {
+                      "id":  "tt0994314",
+                      "type":  "series",
+                      "name":  "Code Geass",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0994314/img",
+                      "releaseInfo":  "2006"
+                  },
+                  {
+                      "id":  "tt2098220",
+                      "type":  "series",
+                      "name":  "Hunter x Hunter",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2098220/img",
+                      "releaseInfo":  "2011"
+                  },
+                  {
+                      "id":  "tt6357658",
+                      "type":  "series",
+                      "name":  "Baki - O Campeão",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6357658/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt0481256",
+                      "type":  "series",
+                      "name":  "Hajime no Ippo: The Fighting!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0481256/img",
+                      "releaseInfo":  "2000"
+                  },
+                  {
+                      "id":  "tt0965547",
+                      "type":  "series",
+                      "name":  "Slam Dunk",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0965547/img",
+                      "releaseInfo":  "1993"
+                  },
+                  {
+                      "id":  "tt0385426",
+                      "type":  "series",
+                      "name":  "Initial D",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0385426/img",
+                      "releaseInfo":  "1998"
+                  },
+                  {
+                      "id":  "tt0843548",
+                      "type":  "series",
+                      "name":  "A Lenda do Zorro",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0843548/img",
+                      "releaseInfo":  "1996"
+                  },
+                  {
+                      "id":  "tt0058817",
+                      "type":  "series",
+                      "name":  "Kimba, o Leão Branco",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0058817/img",
+                      "releaseInfo":  "1965"
+                  },
+                  {
+                      "id":  "tt0081852",
+                      "type":  "series",
+                      "name":  "Dr. Slump \u0026 Arale-chan",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0081852/img",
+                      "releaseInfo":  "1981"
+                  },
+                  {
+                      "id":  "tt0209580",
+                      "type":  "series",
+                      "name":  "Cinderela 77",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0209580/img",
+                      "releaseInfo":  "1977"
+                  },
+                  {
+                      "id":  "tt0296416",
+                      "type":  "series",
+                      "name":  "A Lenda da Branca de Neve",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0296416/img",
+                      "releaseInfo":  "1994"
+                  },
+                  {
+                      "id":  "tt0209695",
+                      "type":  "series",
+                      "name":  "Os Miseráveis",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0209695/img",
+                      "releaseInfo":  "1967"
+                  },
+                  {
+                      "id":  "tt0078560",
+                      "type":  "series",
+                      "name":  "Akage no Anne",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0078560/img",
+                      "releaseInfo":  "1979"
+                  },
+                  {
+                      "id":  "tt7050978",
+                      "type":  "series",
+                      "name":  "Dorothy e o Mágico de Oz",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7050978/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt0168362",
+                      "type":  "series",
+                      "name":  "ペリーヌ物語",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0168362/img",
+                      "releaseInfo":  "1978"
+                  },
+                  {
+                      "id":  "tt0088693",
+                      "type":  "series",
+                      "name":  "Alice no País das Maravilhas",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0088693/img",
+                      "releaseInfo":  "1985"
+                  },
+                  {
+                      "id":  "tt0159193",
+                      "type":  "series",
+                      "name":  "Mobile Suit Gundam Wing",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0159193/img",
+                      "releaseInfo":  "1995"
+                  },
+                  {
+                      "id":  "tt1134000",
+                      "type":  "series",
+                      "name":  "Mobile Suit Gundam 00",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1134000/img",
+                      "releaseInfo":  "2007"
+                  },
+                  {
+                      "id":  "tt4201628",
+                      "type":  "series",
+                      "name":  "Pinóquio",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4201628/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt1216150",
+                      "type":  "series",
+                      "name":  "Macross Frontier",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1216150/img",
+                      "releaseInfo":  "2008"
+                  },
+                  {
+                      "id":  "tt0086817",
+                      "type":  "series",
+                      "name":  "Transformers",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0086817/img",
+                      "releaseInfo":  "1984"
+                  },
+                  {
+                      "id":  "tt0088595",
+                      "type":  "series",
+                      "name":  "Robotech",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0088595/img",
+                      "releaseInfo":  "1985"
+                  },
+                  {
+                      "id":  "tt8533890",
+                      "type":  "series",
+                      "name":  "Inazuma Eleven GO Galaxy",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8533890/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt5580664",
+                      "type":  "series",
+                      "name":  "Voltron: O Defensor Lendario",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5580664/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt1224144",
+                      "type":  "series",
+                      "name":  "REBORN!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1224144/img",
+                      "releaseInfo":  "2006"
+                  },
+                  {
+                      "id":  "tt1528406",
+                      "type":  "series",
+                      "name":  "Fairy Tail",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1528406/img",
+                      "releaseInfo":  "2009"
+                  },
+                  {
+                      "id":  "tt1214085",
+                      "type":  "series",
+                      "name":  "Soul Eater",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1214085/img",
+                      "releaseInfo":  "2008"
+                  },
+                  {
+                      "id":  "tt0899258",
+                      "type":  "series",
+                      "name":  "D.Gray-Man",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0899258/img",
+                      "releaseInfo":  "2006"
+                  },
+                  {
+                      "id":  "tt0185066",
+                      "type":  "series",
+                      "name":  "銀河鉄道999",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0185066/img",
+                      "releaseInfo":  "1978"
+                  },
+                  {
+                      "id":  "tt0437719",
+                      "type":  "series",
+                      "name":  "Gankutsuou",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0437719/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt0167565",
+                      "type":  "series",
+                      "name":  "O Conde de Monte Cristo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0167565/img",
+                      "releaseInfo":  "1998"
+                  },
+                  {
+                      "id":  "tt0387724",
+                      "type":  "series",
+                      "name":  "Blue Gender",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0387724/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt0115263",
+                      "type":  "series",
+                      "name":  "Martian Successor Nadesico",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0115263/img",
+                      "releaseInfo":  "1996"
+                  },
+                  {
+                      "id":  "tt0324700",
+                      "type":  "series",
+                      "name":  "Boogiepop wa Warawanai",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0324700/img",
+                      "releaseInfo":  "2000"
+                  },
+                  {
+                      "id":  "tt0240493",
+                      "type":  "series",
+                      "name":  "Excel Saga",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0240493/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt0294154",
+                      "type":  "series",
+                      "name":  "Noir",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0294154/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0291343",
+                      "type":  "series",
+                      "name":  "Megami Kouhosei",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0291343/img",
+                      "releaseInfo":  "2000"
+                  },
+                  {
+                      "id":  "tt0361140",
+                      "type":  "series",
+                      "name":  ".hack",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0361140/img",
+                      "releaseInfo":  "2002"
+                  },
+                  {
+                      "id":  "tt0296324",
+                      "type":  "series",
+                      "name":  "Arjuna: A Deusa do Tempo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0296324/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0429439",
+                      "type":  "series",
+                      "name":  "ストラトス・フォー",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0429439/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt0204087",
+                      "type":  "series",
+                      "name":  "Caçadores de Elfas",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0204087/img",
+                      "releaseInfo":  "1996"
+                  },
+                  {
+                      "id":  "tt0106076",
+                      "type":  "series",
+                      "name":  "The Irresponsible Captain Tylor",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0106076/img",
+                      "releaseInfo":  "1993"
+                  },
+                  {
+                      "id":  "tt0159175",
+                      "type":  "series",
+                      "name":  "Lupin III",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0159175/img",
+                      "releaseInfo":  "1971"
+                  },
+                  {
+                      "id":  "tt7407236",
+                      "type":  "series",
+                      "name":  "Legend of the Galactic Heroes: Die Neue These",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7407236/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt1166871",
+                      "type":  "series",
+                      "name":  "Golgo 13",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1166871/img",
+                      "releaseInfo":  "2008"
+                  },
+                  {
+                      "id":  "tt0270758",
+                      "type":  "series",
+                      "name":  "Aika",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0270758/img",
+                      "releaseInfo":  "1997"
+                  },
+                  {
+                      "id":  "tt0159208",
+                      "type":  "series",
+                      "name":  "City Hunter",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0159208/img",
+                      "releaseInfo":  "1987"
+                  },
+                  {
+                      "id":  "tt1308847",
+                      "type":  "series",
+                      "name":  "Hokuto no Ken - Legends of the Dark King -",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1308847/img",
+                      "releaseInfo":  "2008"
+                  },
+                  {
+                      "id":  "tt13550618",
+                      "type":  "series",
+                      "name":  "DD Fist of the North Star",
+                      "poster":  "https://images.metahub.space/poster/medium/tt13550618/img",
+                      "releaseInfo":  "2011"
+                  },
+                  {
+                      "id":  "tt2359704",
+                      "type":  "series",
+                      "name":  "JoJo\u0027s Bizarre Adventure",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2359704/img",
+                      "releaseInfo":  "2012"
+                  },
+                  {
+                      "id":  "tt0318871",
+                      "type":  "series",
+                      "name":  "Berserk",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0318871/img",
+                      "releaseInfo":  "1997"
+                  },
+                  {
+                      "id":  "tt0985344",
+                      "type":  "series",
+                      "name":  "Claymore",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0985344/img",
+                      "releaseInfo":  "2007"
+                  },
+                  {
+                      "id":  "tt0465316",
+                      "type":  "series",
+                      "name":  "Afro Samurai",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0465316/img",
+                      "releaseInfo":  "2007"
+                  },
+                  {
+                      "id":  "tt0423731",
+                      "type":  "series",
+                      "name":  "Samurai Champloo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0423731/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt1048049",
+                      "type":  "series",
+                      "name":  "Devil May Cry",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1048049/img",
+                      "releaseInfo":  "2007"
+                  },
+                  {
+                      "id":  "tt0433722",
+                      "type":  "series",
+                      "name":  "Paranoia Agent",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0433722/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt0988824",
+                      "type":  "series",
+                      "name":  "Naruto Shippuden",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0988824/img",
+                      "releaseInfo":  "2007"
+                  },
+                  {
+                      "id":  "tt4644488",
+                      "type":  "series",
+                      "name":  "Dragon Ball Super",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4644488/img",
+                      "releaseInfo":  "2015"
+                  },
+                  {
+                      "id":  "tt6342474",
+                      "type":  "series",
+                      "name":  "Boruto: Naruto Next Generations",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6342474/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt1409055",
+                      "type":  "series",
+                      "name":  "Dragon Ball Z Kai",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1409055/img",
+                      "releaseInfo":  "2009"
+                  },
+                  {
+                      "id":  "tt2230515",
+                      "type":  "series",
+                      "name":  "Os Cavaleiros do Zodíaco: Ômega",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2230515/img",
+                      "releaseInfo":  "2012"
+                  },
+                  {
+                      "id":  "tt4670988",
+                      "type":  "series",
+                      "name":  "Os Cavaleiros do Zodíaco: Alma de Ouro",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4670988/img",
+                      "releaseInfo":  "2015"
+                  },
+                  {
+                      "id":  "tt3741634",
+                      "type":  "series",
+                      "name":  "Tokyo Ghoul",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3741634/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt5626028",
+                      "type":  "series",
+                      "name":  "My Hero Academia",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5626028/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt2560140",
+                      "type":  "series",
+                      "name":  "Attack on Titan",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2560140/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt4508902",
+                      "type":  "series",
+                      "name":  "One-Punch Man",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4508902/img",
+                      "releaseInfo":  "2015"
+                  },
+                  {
+                      "id":  "tt9335498",
+                      "type":  "series",
+                      "name":  "Demon Slayer: Kimetsu no Yaiba",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9335498/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt2250192",
+                      "type":  "series",
+                      "name":  "Sword Art Online",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2250192/img",
+                      "releaseInfo":  "2012"
+                  },
+                  {
+                      "id":  "tt7441658",
+                      "type":  "series",
+                      "name":  "Black Clover",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7441658/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt6901486",
+                      "type":  "series",
+                      "name":  "Seven Mortal Sins",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6901486/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt5897304",
+                      "type":  "series",
+                      "name":  "Mob Psycho 100",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5897304/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt9679542",
+                      "type":  "series",
+                      "name":  "Dr. Stone",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9679542/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt3909224",
+                      "type":  "series",
+                      "name":  "The Seven Deadly Sins",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3909224/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt9307686",
+                      "type":  "series",
+                      "name":  "Fire Force",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9307686/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt8788458",
+                      "type":  "series",
+                      "name":  "The Promised Neverland",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8788458/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt10233448",
+                      "type":  "series",
+                      "name":  "VINLAND SAGA",
+                      "poster":  "https://images.metahub.space/poster/medium/tt10233448/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt1910272",
+                      "type":  "series",
+                      "name":  "Steins;Gate",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1910272/img",
+                      "releaseInfo":  "2011"
+                  },
+                  {
+                      "id":  "tt3742982",
+                      "type":  "series",
+                      "name":  "Akame ga Kill!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3742982/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt3114390",
+                      "type":  "series",
+                      "name":  "Kill la Kill",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3114390/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt1279024",
+                      "type":  "series",
+                      "name":  "Toradora!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1279024/img",
+                      "releaseInfo":  "2008"
+                  },
+                  {
+                      "id":  "tt0948103",
+                      "type":  "series",
+                      "name":  "Gurren Lagann",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0948103/img",
+                      "releaseInfo":  "2007"
+                  },
+                  {
+                      "id":  "tt7078180",
+                      "type":  "series",
+                      "name":  "Violet Evergarden",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7078180/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt5370118",
+                      "type":  "series",
+                      "name":  "KONOSUBA: As Bênçãos de Deus Neste Mundo Maravilhoso!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5370118/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt3895150",
+                      "type":  "series",
+                      "name":  "Your lie in April",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3895150/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt5607616",
+                      "type":  "series",
+                      "name":  "Re:Zero - Começando uma Vida em Outro Mundo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5607616/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt4869896",
+                      "type":  "series",
+                      "name":  "Overlord",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4869896/img",
+                      "releaseInfo":  "2015"
+                  },
+                  {
+                      "id":  "tt9054364",
+                      "type":  "series",
+                      "name":  "That Time I Got Reincarnated as a Slime",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9054364/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt8690728",
+                      "type":  "series",
+                      "name":  "GOBLIN SLAYER",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8690728/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt9529546",
+                      "type":  "series",
+                      "name":  "The Rising of the Shield Hero",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9529546/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt7865090",
+                      "type":  "series",
+                      "name":  "DARLING in the FRANXX",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7865090/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt9058134",
+                      "type":  "series",
+                      "name":  "KENGAN ASHURA",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9058134/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt2348803",
+                      "type":  "series",
+                      "name":  "Kuroko\u0027s Basketball",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2348803/img",
+                      "releaseInfo":  "2012"
+                  },
+                  {
+                      "id":  "tt2942228",
+                      "type":  "series",
+                      "name":  "Yowamushi Pedal",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2942228/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt3398540",
+                      "type":  "series",
+                      "name":  "HAIKYU!!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3398540/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt7965802",
+                      "type":  "series",
+                      "name":  "Megalo Box",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7965802/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt2904418",
+                      "type":  "series",
+                      "name":  "Free!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2904418/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt3837246",
+                      "type":  "series",
+                      "name":  "Assassination Classroom",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3837246/img",
+                      "releaseInfo":  "2015"
+                  },
+                  {
+                      "id":  "tt4731072",
+                      "type":  "series",
+                      "name":  "Food Wars! Shokugeki no Soma",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4731072/img",
+                      "releaseInfo":  "2015"
+                  },
+                  {
+                      "id":  "tt3225270",
+                      "type":  "series",
+                      "name":  "Noragami",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3225270/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt6112556",
+                      "type":  "series",
+                      "name":  "Yuri!!! on ICE",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6112556/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt1799631",
+                      "type":  "series",
+                      "name":  "Blue Exorcist",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1799631/img",
+                      "releaseInfo":  "2011"
+                  },
+                  {
+                      "id":  "tt5679720",
+                      "type":  "series",
+                      "name":  "Bungo Stray Dogs",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5679720/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt4584326",
+                      "type":  "series",
+                      "name":  "Seraph of the End",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4584326/img",
+                      "releaseInfo":  "2015"
+                  },
+                  {
+                      "id":  "tt3358020",
+                      "type":  "series",
+                      "name":  "Parasyte: The Maxim",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3358020/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt2942218",
+                      "type":  "series",
+                      "name":  "Log Horizon",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2942218/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt3104072",
+                      "type":  "series",
+                      "name":  "Tokyo Ravens",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3104072/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt3431758",
+                      "type":  "series",
+                      "name":  "No Game, No Life",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3431758/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt6823264",
+                      "type":  "series",
+                      "name":  "アキラとあきら",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6823264/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt6768600",
+                      "type":  "series",
+                      "name":  "Sword Oratoria: Is it Wrong to Try to Pick Up Girls in a Dungeon? On the Side",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6768600/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt6660498",
+                      "type":  "series",
+                      "name":  "Devilman Crybaby",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6660498/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt6517102",
+                      "type":  "series",
+                      "name":  "Castlevania",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6517102/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt8019444",
+                      "type":  "series",
+                      "name":  "Aggretsuko",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8019444/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt9348716",
+                      "type":  "series",
+                      "name":  "Rilakkuma e Kaoru",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9348716/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt8107988",
+                      "type":  "series",
+                      "name":  "Carole e Tuesday",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8107988/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt8963328",
+                      "type":  "series",
+                      "name":  "Hi Score Girl",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8963328/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt7131720",
+                      "type":  "series",
+                      "name":  "Kakegurui",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7131720/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt11043632",
+                      "type":  "series",
+                      "name":  "BEASTARS - O Lobo Bom",
+                      "poster":  "https://images.metahub.space/poster/medium/tt11043632/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt5537534",
+                      "type":  "series",
+                      "name":  "AJIN: Demi-Human",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5537534/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt3398976",
+                      "type":  "series",
+                      "name":  "Knights of Sidonia",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3398976/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt2313743",
+                      "type":  "series",
+                      "name":  "Blame!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2313743/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt3544556",
+                      "type":  "series",
+                      "name":  "ALDNOAH.ZERO",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3544556/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt2632044",
+                      "type":  "series",
+                      "name":  "Suisei no Gargantia",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2632044/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt5895314",
+                      "type":  "series",
+                      "name":  "Kuromukuro",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5895314/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt7211600",
+                      "type":  "series",
+                      "name":  "Lost Song",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7211600/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt8565136",
+                      "type":  "series",
+                      "name":  "Sirius the Jaeger",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8565136/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt8116380",
+                      "type":  "series",
+                      "name":  "A.I.C.O.",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8116380/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt7944664",
+                      "type":  "series",
+                      "name":  "B: The Beginning",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7944664/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt9316078",
+                      "type":  "series",
+                      "name":  "Hero Mask",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9316078/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt9348718",
+                      "type":  "series",
+                      "name":  "7Seeds",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9348718/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt5066664",
+                      "type":  "series",
+                      "name":  "Cannon Busters",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5066664/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt8699270",
+                      "type":  "series",
+                      "name":  "Ultraman",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8699270/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt9561968",
+                      "type":  "series",
+                      "name":  "Ingress The Animation",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9561968/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt9522354",
+                      "type":  "series",
+                      "name":  "Revisions",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9522354/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt3621796",
+                      "type":  "series",
+                      "name":  "Fate/stay night [Unlimited Blade Works]",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3621796/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt7415066",
+                      "type":  "series",
+                      "name":  "SWORDGAI: The Animation",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7415066/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt2051178",
+                      "type":  "series",
+                      "name":  "Fate/Zero",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2051178/img",
+                      "releaseInfo":  "2011"
+                  },
+                  {
+                      "id":  "tt2425098",
+                      "type":  "series",
+                      "name":  "Magi",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2425098/img",
+                      "releaseInfo":  "2012"
+                  },
+                  {
+                      "id":  "tt7940468",
+                      "type":  "series",
+                      "name":  "Fate/EXTRA Last Encore",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7940468/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt4431276",
+                      "type":  "series",
+                      "name":  "Magi: As Aventuras de Sinbad",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4431276/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt6424454",
+                      "type":  "series",
+                      "name":  "Fate/Apocrypha",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6424454/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt6352180",
+                      "type":  "series",
+                      "name":  "Little Witch Academia",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6352180/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt4574736",
+                      "type":  "series",
+                      "name":  "Charlotte",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4574736/img",
+                      "releaseInfo":  "2015"
+                  },
+                  {
+                      "id":  "tt5249462",
+                      "type":  "series",
+                      "name":  "ERASED",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5249462/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt1639109",
+                      "type":  "series",
+                      "name":  "Angel Beats!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1639109/img",
+                      "releaseInfo":  "2010"
+                  },
+                  {
+                      "id":  "tt1773185",
+                      "type":  "series",
+                      "name":  "Puella Magi Madoka Magica",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1773185/img",
+                      "releaseInfo":  "2011"
+                  },
+                  {
+                      "id":  "tt2379308",
+                      "type":  "series",
+                      "name":  "Psycho-Pass",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2379308/img",
+                      "releaseInfo":  "2012"
+                  },
+                  {
+                      "id":  "tt1118804",
+                      "type":  "series",
+                      "name":  "Clannad",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1118804/img",
+                      "releaseInfo":  "2007"
+                  },
+                  {
+                      "id":  "tt0346314",
+                      "type":  "series",
+                      "name":  "Ghost in the Shell: Stand Alone Complex",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0346314/img",
+                      "releaseInfo":  "2002"
+                  },
+                  {
+                      "id":  "tt1913273",
+                      "type":  "series",
+                      "name":  "Anohana: The Flower We Saw That Day",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1913273/img",
+                      "releaseInfo":  "2011"
+                  },
+                  {
+                      "id":  "tt1584000",
+                      "type":  "series",
+                      "name":  "Durarara!!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1584000/img",
+                      "releaseInfo":  "2010"
+                  },
+                  {
+                      "id":  "tt6340502",
+                      "type":  "series",
+                      "name":  "INUYASHIKI O ÚLTIMO HERÓI",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6340502/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt1480925",
+                      "type":  "series",
+                      "name":  "Monogatari",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1480925/img",
+                      "releaseInfo":  "2009"
+                  },
+                  {
+                      "id":  "tt9458304",
+                      "type":  "series",
+                      "name":  "Dororo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9458304/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt7222086",
+                      "type":  "series",
+                      "name":  "Made in Abyss",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7222086/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt8515016",
+                      "type":  "series",
+                      "name":  "Banana Fish",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8515016/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt7790776",
+                      "type":  "series",
+                      "name":  "Houseki no Kuni",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7790776/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt9522300",
+                      "type":  "series",
+                      "name":  "Kaguya-sama: Love Is War",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9522300/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt8673610",
+                      "type":  "series",
+                      "name":  "Cells at Work!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8673610/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt9584920",
+                      "type":  "series",
+                      "name":  "The Quintessential Quintuplets",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9584920/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt9304350",
+                      "type":  "series",
+                      "name":  "Fruits Basket",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9304350/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt6348126",
+                      "type":  "series",
+                      "name":  "Beyblade Burst",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6348126/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt1783878",
+                      "type":  "series",
+                      "name":  "Digimon Xros Wars",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1783878/img",
+                      "releaseInfo":  "2010"
+                  },
+                  {
+                      "id":  "tt2363624",
+                      "type":  "series",
+                      "name":  "Yu-Gi-Oh! Zexal",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2363624/img",
+                      "releaseInfo":  "2011"
+                  },
+                  {
+                      "id":  "tt3696476",
+                      "type":  "series",
+                      "name":  "Yu-Gi-Oh! Arc-V",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3696476/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt5628740",
+                      "type":  "series",
+                      "name":  "Yu-Gi-Oh! VRAINS",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5628740/img",
+                      "releaseInfo":  "2017"
+                  }
+              ]
+}

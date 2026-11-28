@@ -1,0 +1,1054 @@
+﻿{
+    "metas":  [
+                  {
+                      "id":  "tt0347246",
+                      "type":  "movie",
+                      "name":  "O Fantasma do Futuro 2: A Inocência",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0347246/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt0495596",
+                      "type":  "movie",
+                      "name":  "Contos de Terramar",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0495596/img",
+                      "releaseInfo":  "2006"
+                  },
+                  {
+                      "id":  "tt0110008",
+                      "type":  "movie",
+                      "name":  "PomPoko: A Grande Batalha dos Guaxinins",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0110008/img",
+                      "releaseInfo":  "1994"
+                  },
+                  {
+                      "id":  "tt0096283",
+                      "type":  "movie",
+                      "name":  "Meu Amigo Totoro",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0096283/img",
+                      "releaseInfo":  "1988"
+                  },
+                  {
+                      "id":  "tt0108432",
+                      "type":  "movie",
+                      "name":  "Eu Posso Ouvir o Oceano",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0108432/img",
+                      "releaseInfo":  "1993"
+                  },
+                  {
+                      "id":  "tt0245429",
+                      "type":  "movie",
+                      "name":  "A Viagem de Chihiro",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0245429/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0876563",
+                      "type":  "movie",
+                      "name":  "Ponyo - Uma Amizade que Veio do Mar",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0876563/img",
+                      "releaseInfo":  "2008"
+                  },
+                  {
+                      "id":  "tt2576852",
+                      "type":  "movie",
+                      "name":  "O Conto da Princesa Kaguya",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2576852/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt0347149",
+                      "type":  "movie",
+                      "name":  "O Castelo Animado",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0347149/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt0206013",
+                      "type":  "movie",
+                      "name":  "Meus Vizinhos, Os Yamadas",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0206013/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt0347618",
+                      "type":  "movie",
+                      "name":  "O Reino dos Gatos",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0347618/img",
+                      "releaseInfo":  "2002"
+                  },
+                  {
+                      "id":  "tt0092067",
+                      "type":  "movie",
+                      "name":  "O Castelo no Céu",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0092067/img",
+                      "releaseInfo":  "1986"
+                  },
+                  {
+                      "id":  "tt0094625",
+                      "type":  "movie",
+                      "name":  "Akira",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0094625/img",
+                      "releaseInfo":  "1988"
+                  },
+                  {
+                      "id":  "tt0491652",
+                      "type":  "movie",
+                      "name":  "O Túmulo dos Vagalumes",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0491652/img",
+                      "releaseInfo":  "2005"
+                  },
+                  {
+                      "id":  "tt0113824",
+                      "type":  "movie",
+                      "name":  "Sussurros do Coração",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0113824/img",
+                      "releaseInfo":  "1995"
+                  },
+                  {
+                      "id":  "tt0087544",
+                      "type":  "movie",
+                      "name":  "Nausicaä do Vale do Vento",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0087544/img",
+                      "releaseInfo":  "1984"
+                  },
+                  {
+                      "id":  "tt0102587",
+                      "type":  "movie",
+                      "name":  "Memórias de Ontem",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0102587/img",
+                      "releaseInfo":  "1991"
+                  },
+                  {
+                      "id":  "tt0097814",
+                      "type":  "movie",
+                      "name":  "O Serviço de Entregas da Kiki",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0097814/img",
+                      "releaseInfo":  "1989"
+                  },
+                  {
+                      "id":  "tt1568921",
+                      "type":  "movie",
+                      "name":  "O Mundo dos Pequeninos",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1568921/img",
+                      "releaseInfo":  "2010"
+                  },
+                  {
+                      "id":  "tt0119698",
+                      "type":  "movie",
+                      "name":  "Princesa Mononoke",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0119698/img",
+                      "releaseInfo":  "1997"
+                  },
+                  {
+                      "id":  "tt0293416",
+                      "type":  "movie",
+                      "name":  "Metrópolis",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0293416/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt3398268",
+                      "type":  "movie",
+                      "name":  "As Memórias de Marnie",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3398268/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt0851578",
+                      "type":  "movie",
+                      "name":  "Paprika",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0851578/img",
+                      "releaseInfo":  "2006"
+                  },
+                  {
+                      "id":  "tt0113568",
+                      "type":  "movie",
+                      "name":  "Ghost in the Shell: O Fantasma do Futuro",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0113568/img",
+                      "releaseInfo":  "1995"
+                  },
+                  {
+                      "id":  "tt0104652",
+                      "type":  "movie",
+                      "name":  "Porco Rosso: O Último Herói Romântico",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0104652/img",
+                      "releaseInfo":  "1992"
+                  },
+                  {
+                      "id":  "tt1798188",
+                      "type":  "movie",
+                      "name":  "Da Colina Kokuriko",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1798188/img",
+                      "releaseInfo":  "2011"
+                  },
+                  {
+                      "id":  "tt2013293",
+                      "type":  "movie",
+                      "name":  "Vidas ao Vento",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2013293/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt0185708",
+                      "type":  "movie",
+                      "name":  "Street Fighter Alpha: O Filme",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0185708/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt0216651",
+                      "type":  "movie",
+                      "name":  "Vampire Hunter D: Bloodlust",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0216651/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0114563",
+                      "type":  "movie",
+                      "name":  "Street Fighter II: O Filme",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0114563/img",
+                      "releaseInfo":  "1994"
+                  },
+                  {
+                      "id":  "tt0348121",
+                      "type":  "movie",
+                      "name":  "Steamboy",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0348121/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt0326143",
+                      "type":  "movie",
+                      "name":  "Os Cavaleiros do Zodíaco: A Lenda dos Defensores de Atena",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0326143/img",
+                      "releaseInfo":  "1988"
+                  },
+                  {
+                      "id":  "tt0326101",
+                      "type":  "movie",
+                      "name":  "Os Cavaleiros do Zodíaco: Os Guerreiros do Armagedon",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0326101/img",
+                      "releaseInfo":  "1989"
+                  },
+                  {
+                      "id":  "tt0156887",
+                      "type":  "movie",
+                      "name":  "Perfect Blue",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0156887/img",
+                      "releaseInfo":  "1998"
+                  },
+                  {
+                      "id":  "tt0275277",
+                      "type":  "movie",
+                      "name":  "Cowboy Bebop: O Filme",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0275277/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0322918",
+                      "type":  "movie",
+                      "name":  "Os Cavaleiros do Zodíaco: A Grande Batalha dos Deuses",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0322918/img",
+                      "releaseInfo":  "1988"
+                  },
+                  {
+                      "id":  "tt0142233",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Z: A Árvore do Poder",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0142233/img",
+                      "releaseInfo":  "1990"
+                  },
+                  {
+                      "id":  "tt0142238",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Z: A Batalha nos Dois Mundos",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0142238/img",
+                      "releaseInfo":  "1993"
+                  },
+                  {
+                      "id":  "tt0291350",
+                      "type":  "movie",
+                      "name":  "Atriz Milenar",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0291350/img",
+                      "releaseInfo":  "2002"
+                  },
+                  {
+                      "id":  "tt0142251",
+                      "type":  "movie",
+                      "name":  "Dragon Ball: A Lenda de Shenlong",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0142251/img",
+                      "releaseInfo":  "1986"
+                  },
+                  {
+                      "id":  "tt0142239",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Z: O Retorno do Guerreiro Lendário",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0142239/img",
+                      "releaseInfo":  "1994"
+                  },
+                  {
+                      "id":  "tt0142242",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Z: O Poder Invencível",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0142242/img",
+                      "releaseInfo":  "1993"
+                  },
+                  {
+                      "id":  "tt0142248",
+                      "type":  "movie",
+                      "name":  "Dragon Ball: Uma Aventura Mística",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0142248/img",
+                      "releaseInfo":  "1988"
+                  },
+                  {
+                      "id":  "tt0142241",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Z: O Retorno dos Andróides",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0142241/img",
+                      "releaseInfo":  "1992"
+                  },
+                  {
+                      "id":  "tt0142240",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Z: O Homem Mais Forte do Mundo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0142240/img",
+                      "releaseInfo":  "1990"
+                  },
+                  {
+                      "id":  "tt0142250",
+                      "type":  "movie",
+                      "name":  "Dragon Ball: Em Busca do Poder",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0142250/img",
+                      "releaseInfo":  "1996"
+                  },
+                  {
+                      "id":  "tt0287635",
+                      "type":  "movie",
+                      "name":  "Pokémon 4: Viajantes do Tempo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0287635/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0142244",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Z: Goku, o Super Saiyajin",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0142244/img",
+                      "releaseInfo":  "1991"
+                  },
+                  {
+                      "id":  "tt0420076",
+                      "type":  "movie",
+                      "name":  "Pokémon 6: Jirachi - Realizador de Desejos",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0420076/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt0235679",
+                      "type":  "movie",
+                      "name":  "Pokémon 3: O Feitiço dos Unown",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0235679/img",
+                      "releaseInfo":  "2000"
+                  },
+                  {
+                      "id":  "tt0142235",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Z: Devolva-me Gohan",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0142235/img",
+                      "releaseInfo":  "1989"
+                  },
+                  {
+                      "id":  "tt0805605",
+                      "type":  "movie",
+                      "name":  "Os Cavaleiros do Zodíaco: Prólogo do Céu",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0805605/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt0347791",
+                      "type":  "movie",
+                      "name":  "Heróis Pokémon: Latios \u0026 Latias",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0347791/img",
+                      "releaseInfo":  "2002"
+                  },
+                  {
+                      "id":  "tt0220454",
+                      "type":  "movie",
+                      "name":  "Fatal Fury 2: O Desafio de Krauser",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0220454/img",
+                      "releaseInfo":  "1993"
+                  },
+                  {
+                      "id":  "tt0323869",
+                      "type":  "movie",
+                      "name":  "Os Cavaleiros do Zodíaco: O Santo Guerreiro",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0323869/img",
+                      "releaseInfo":  "1987"
+                  },
+                  {
+                      "id":  "tt0142243",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Z: O Ataque do Dragão",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0142243/img",
+                      "releaseInfo":  "1995"
+                  },
+                  {
+                      "id":  "tt0210234",
+                      "type":  "movie",
+                      "name":  "Pokémon: O Filme 2000 - O Poder de Um",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0210234/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt0366621",
+                      "type":  "movie",
+                      "name":  "InuYasha 2: O Castelo das Ilusões Dentro do Espelho",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0366621/img",
+                      "releaseInfo":  "2002"
+                  },
+                  {
+                      "id":  "tt0322645",
+                      "type":  "movie",
+                      "name":  "InuYasha 1: Sentimentos que Transcendem o Tempo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0322645/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt0435286",
+                      "type":  "movie",
+                      "name":  "Pokémon 7: Alma Gêmea",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0435286/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt0142236",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Z: Uma Nova Fusão",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0142236/img",
+                      "releaseInfo":  "1995"
+                  },
+                  {
+                      "id":  "tt0142234",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Z: O Combate Final, Bio-Broly",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0142234/img",
+                      "releaseInfo":  "1994"
+                  },
+                  {
+                      "id":  "tt0388473",
+                      "type":  "movie",
+                      "name":  "Padrinhos de Tóquio",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0388473/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt0401233",
+                      "type":  "movie",
+                      "name":  "Appleseed",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0401233/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt0970472",
+                      "type":  "movie",
+                      "name":  "ベクシル 2077日本鎖国",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0970472/img",
+                      "releaseInfo":  "2007"
+                  },
+                  {
+                      "id":  "tt0473658",
+                      "type":  "movie",
+                      "name":  "InuYasha 4: Fogo na Ilha Mística",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0473658/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt0259974",
+                      "type":  "movie",
+                      "name":  "Digimon: O Filme",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0259974/img",
+                      "releaseInfo":  "2000"
+                  },
+                  {
+                      "id":  "tt0113799",
+                      "type":  "movie",
+                      "name":  "Memories",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0113799/img",
+                      "releaseInfo":  "1995"
+                  },
+                  {
+                      "id":  "tt1043842",
+                      "type":  "movie",
+                      "name":  "Appleseed Ex Machina",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1043842/img",
+                      "releaseInfo":  "2007"
+                  },
+                  {
+                      "id":  "tt1474276",
+                      "type":  "movie",
+                      "name":  "Guerras de Verão",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1474276/img",
+                      "releaseInfo":  "2009"
+                  },
+                  {
+                      "id":  "tt1480660",
+                      "type":  "movie",
+                      "name":  "Halo: Lendas",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1480660/img",
+                      "releaseInfo":  "2010"
+                  },
+                  {
+                      "id":  "tt5323662",
+                      "type":  "movie",
+                      "name":  "A Voz do Silêncio",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5323662/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt0385700",
+                      "type":  "movie",
+                      "name":  "Final Fantasy VII: Advent Children",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0385700/img",
+                      "releaseInfo":  "2005"
+                  },
+                  {
+                      "id":  "tt0328832",
+                      "type":  "movie",
+                      "name":  "Animatrix",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0328832/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt0190641",
+                      "type":  "movie",
+                      "name":  "Pokémon: O Filme - Mewtwo Contra-Ataca",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0190641/img",
+                      "releaseInfo":  "1998"
+                  },
+                  {
+                      "id":  "tt0107692",
+                      "type":  "movie",
+                      "name":  "Ninja Scroll: O Filme",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0107692/img",
+                      "releaseInfo":  "1993"
+                  },
+                  {
+                      "id":  "tt0301083",
+                      "type":  "movie",
+                      "name":  "Sakura Card Captors: A Carta Selada",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0301083/img",
+                      "releaseInfo":  "2000"
+                  },
+                  {
+                      "id":  "tt0164917",
+                      "type":  "movie",
+                      "name":  "Spriggan",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0164917/img",
+                      "releaseInfo":  "1998"
+                  },
+                  {
+                      "id":  "tt0275230",
+                      "type":  "movie",
+                      "name":  "BLOOD THE LAST VAMPIRE",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0275230/img",
+                      "releaseInfo":  "2000"
+                  },
+                  {
+                      "id":  "tt1125254",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Z: Uma Vingança Para Freeza",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1125254/img",
+                      "releaseInfo":  "1991"
+                  },
+                  {
+                      "id":  "tt0087660",
+                      "type":  "movie",
+                      "name":  "Macross: A Batalha Final",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0087660/img",
+                      "releaseInfo":  "1984"
+                  },
+                  {
+                      "id":  "tt0220218",
+                      "type":  "movie",
+                      "name":  "サイバーシティ OEDO 808",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0220218/img",
+                      "releaseInfo":  "1990"
+                  },
+                  {
+                      "id":  "tt9426210",
+                      "type":  "movie",
+                      "name":  "O Tempo com Você",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9426210/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt1117563",
+                      "type":  "movie",
+                      "name":  "Batman: O Cavaleiro de Gotham",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1117563/img",
+                      "releaseInfo":  "2008"
+                  },
+                  {
+                      "id":  "tt0173840",
+                      "type":  "movie",
+                      "name":  "Final Fantasy",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0173840/img",
+                      "releaseInfo":  "2001"
+                  },
+                  {
+                      "id":  "tt2591814",
+                      "type":  "movie",
+                      "name":  "O Jardim das Palavras",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2591814/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt0983213",
+                      "type":  "movie",
+                      "name":  "Cinco Centímetros por Segundo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0983213/img",
+                      "releaseInfo":  "2007"
+                  },
+                  {
+                      "id":  "tt1839494",
+                      "type":  "movie",
+                      "name":  "Viagem para Agartha",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1839494/img",
+                      "releaseInfo":  "2011"
+                  },
+                  {
+                      "id":  "tt0124770",
+                      "type":  "movie",
+                      "name":  "Patlabor 2 - O Filme",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0124770/img",
+                      "releaseInfo":  "1993"
+                  },
+                  {
+                      "id":  "tt1105263",
+                      "type":  "movie",
+                      "name":  "劇場版 BLEACH MEMORIES OF NOBODY",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1105263/img",
+                      "releaseInfo":  "2006"
+                  },
+                  {
+                      "id":  "tt5311514",
+                      "type":  "movie",
+                      "name":  "Your Name.",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5311514/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt0396659",
+                      "type":  "movie",
+                      "name":  "InuYasha 3: A Espada Dominadora do Mundo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0396659/img",
+                      "releaseInfo":  "2003"
+                  },
+                  {
+                      "id":  "tt1339302",
+                      "type":  "movie",
+                      "name":  "劇場版 BLEACH Fade to Black 君の名を呼ぶ",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1339302/img",
+                      "releaseInfo":  "2008"
+                  },
+                  {
+                      "id":  "tt0169858",
+                      "type":  "movie",
+                      "name":  "Neon Genesis Evangelion: O Fim do Evangelho",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0169858/img",
+                      "releaseInfo":  "1997"
+                  },
+                  {
+                      "id":  "tt1148261",
+                      "type":  "movie",
+                      "name":  "劇場版 BLEACH The DiamondDust Rebellion もう一つの氷輪丸",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1148261/img",
+                      "releaseInfo":  "2007"
+                  },
+                  {
+                      "id":  "tt0476680",
+                      "type":  "movie",
+                      "name":  "Naruto: O Confronto Ninja no País da Neve",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0476680/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt0193253",
+                      "type":  "movie",
+                      "name":  "Jin-Roh: A Brigada dos Lobos",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0193253/img",
+                      "releaseInfo":  "1999"
+                  },
+                  {
+                      "id":  "tt2263944",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Z: A Batalha dos Deuses",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2263944/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt0485323",
+                      "type":  "movie",
+                      "name":  "Fullmetal Alchemist: O Conquistador de Shamballa",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0485323/img",
+                      "releaseInfo":  "2005"
+                  },
+                  {
+                      "id":  "tt0860906",
+                      "type":  "movie",
+                      "name":  "Evangelion: 2.22 Você (Não) Pode Avançar",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0860906/img",
+                      "releaseInfo":  "2009"
+                  },
+                  {
+                      "id":  "tt3551124",
+                      "type":  "movie",
+                      "name":  "Wicked City",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3551124/img",
+                      "releaseInfo":  "1998"
+                  },
+                  {
+                      "id":  "tt0100339",
+                      "type":  "movie",
+                      "name":  "Patlabor: O Filme",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0100339/img",
+                      "releaseInfo":  "1989"
+                  },
+                  {
+                      "id":  "tt1979319",
+                      "type":  "movie",
+                      "name":  "Samurai X: O Filme",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1979319/img",
+                      "releaseInfo":  "2012"
+                  },
+                  {
+                      "id":  "tt0923811",
+                      "type":  "movie",
+                      "name":  "Evangelion: 1.11 Você (Não) Está Sozinho",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0923811/img",
+                      "releaseInfo":  "2007"
+                  },
+                  {
+                      "id":  "tt1071815",
+                      "type":  "movie",
+                      "name":  "Naruto: Guardiões do Reino da Lua Crescente",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1071815/img",
+                      "releaseInfo":  "2006"
+                  },
+                  {
+                      "id":  "tt2290828",
+                      "type":  "movie",
+                      "name":  "Naruto Shippuden O Filme: Caminho do Ninja",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2290828/img",
+                      "releaseInfo":  "2012"
+                  },
+                  {
+                      "id":  "tt1703049",
+                      "type":  "movie",
+                      "name":  "Trigun: Badlands Rumble",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1703049/img",
+                      "releaseInfo":  "2010"
+                  },
+                  {
+                      "id":  "tt1999167",
+                      "type":  "movie",
+                      "name":  "Naruto Shippuden O Filme: Prisão de Sangue",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1999167/img",
+                      "releaseInfo":  "2011"
+                  },
+                  {
+                      "id":  "tt1481363",
+                      "type":  "movie",
+                      "name":  "Naruto Shippuden O Filme: Herdeiros da Vontade do Fogo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1481363/img",
+                      "releaseInfo":  "2009"
+                  },
+                  {
+                      "id":  "tt2231489",
+                      "type":  "movie",
+                      "name":  "Os Cavaleiros do Zodíaco: A Lenda do Santuário",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2231489/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt11107074",
+                      "type":  "movie",
+                      "name":  "My Hero Academia: O Filme - Ascensão dos Heróis",
+                      "poster":  "https://images.metahub.space/poster/medium/tt11107074/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt7961060",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Super: Broly",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7961060/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt3331846",
+                      "type":  "movie",
+                      "name":  "STAND BY ME Doraemon",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3331846/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt1160524",
+                      "type":  "movie",
+                      "name":  "Naruto Shippuden O Filme: Laços",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1160524/img",
+                      "releaseInfo":  "2008"
+                  },
+                  {
+                      "id":  "tt0988982",
+                      "type":  "movie",
+                      "name":  "Naruto Shippuden: O Filme",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0988982/img",
+                      "releaseInfo":  "2007"
+                  },
+                  {
+                      "id":  "tt0375568",
+                      "type":  "movie",
+                      "name":  "Astro Boy",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0375568/img",
+                      "releaseInfo":  "2009"
+                  },
+                  {
+                      "id":  "tt1703048",
+                      "type":  "movie",
+                      "name":  "Naruto Shippuden O Filme: A Torre Perdida",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1703048/img",
+                      "releaseInfo":  "2010"
+                  },
+                  {
+                      "id":  "tt9430698",
+                      "type":  "movie",
+                      "name":  "One Piece: Stampede",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9430698/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt7745068",
+                      "type":  "movie",
+                      "name":  "My Hero Academia: 2 Heróis - O Filme",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7745068/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt7236034",
+                      "type":  "movie",
+                      "name":  "Eu Quero Comer seu Pâncreas",
+                      "poster":  "https://images.metahub.space/poster/medium/tt7236034/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt3819668",
+                      "type":  "movie",
+                      "name":  "Dragon Ball Z: O Renascimento de Freeza",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3819668/img",
+                      "releaseInfo":  "2015"
+                  },
+                  {
+                      "id":  "tt2140203",
+                      "type":  "movie",
+                      "name":  "Crianças Lobo",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2140203/img",
+                      "releaseInfo":  "2012"
+                  },
+                  {
+                      "id":  "tt5251328",
+                      "type":  "movie",
+                      "name":  "One Piece Gold: O Filme",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5251328/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt2375379",
+                      "type":  "movie",
+                      "name":  "One Piece: Z",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2375379/img",
+                      "releaseInfo":  "2012"
+                  },
+                  {
+                      "id":  "tt4272866",
+                      "type":  "movie",
+                      "name":  "O Rapaz e o Monstro",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4272866/img",
+                      "releaseInfo":  "2015"
+                  },
+                  {
+                      "id":  "tt0381348",
+                      "type":  "movie",
+                      "name":  "O Lugar Prometido em Nossa Juventude",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0381348/img",
+                      "releaseInfo":  "2004"
+                  },
+                  {
+                      "id":  "tt1485763",
+                      "type":  "movie",
+                      "name":  "One Piece: Strong World",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1485763/img",
+                      "releaseInfo":  "2010"
+                  },
+                  {
+                      "id":  "tt6900448",
+                      "type":  "movie",
+                      "name":  "Mirai",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6900448/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt4618398",
+                      "type":  "movie",
+                      "name":  "Boruto: Naruto O Filme",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4618398/img",
+                      "releaseInfo":  "2015"
+                  },
+                  {
+                      "id":  "tt6336356",
+                      "type":  "movie",
+                      "name":  "Mary e a Flor da Feiticeira",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6336356/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt5914996",
+                      "type":  "movie",
+                      "name":  "No Game, No Life: Zero",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5914996/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt3717532",
+                      "type":  "movie",
+                      "name":  "The Last Naruto: O Filme",
+                      "poster":  "https://images.metahub.space/poster/medium/tt3717532/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt0088889",
+                      "type":  "movie",
+                      "name":  "Olhos de Gato",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0088889/img",
+                      "releaseInfo":  "1985"
+                  },
+                  {
+                      "id":  "tt0860907",
+                      "type":  "movie",
+                      "name":  "Evangelion: 3.33 Você (Não) Pode Refazer",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0860907/img",
+                      "releaseInfo":  "2012"
+                  },
+                  {
+                      "id":  "tt5544384",
+                      "type":  "movie",
+                      "name":  "Sword Art Online: Ordinal Scale",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5544384/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt8223844",
+                      "type":  "movie",
+                      "name":  "Heróis modestos: Cinema de Curtas da Ponoc",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8223844/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt0107688",
+                      "type":  "movie",
+                      "name":  "O Estranho Mundo de Jack",
+                      "poster":  "https://images.metahub.space/poster/medium/tt0107688/img",
+                      "releaseInfo":  "1993"
+                  },
+                  {
+                      "id":  "tt9116358",
+                      "type":  "movie",
+                      "name":  "Promare",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9116358/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt9775360",
+                      "type":  "movie",
+                      "name":  "Batman vs. As Tartarugas Ninjas",
+                      "poster":  "https://images.metahub.space/poster/medium/tt9775360/img",
+                      "releaseInfo":  "2019"
+                  },
+                  {
+                      "id":  "tt6452332",
+                      "type":  "movie",
+                      "name":  "Lu Está Livre",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6452332/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt1174954",
+                      "type":  "movie",
+                      "name":  "Resident Evil: Degeneração",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1174954/img",
+                      "releaseInfo":  "2008"
+                  },
+                  {
+                      "id":  "tt1753496",
+                      "type":  "movie",
+                      "name":  "Resident Evil: Condenação",
+                      "poster":  "https://images.metahub.space/poster/medium/tt1753496/img",
+                      "releaseInfo":  "2012"
+                  },
+                  {
+                      "id":  "tt5595168",
+                      "type":  "movie",
+                      "name":  "Kingsglaive: Final Fantasy XV",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5595168/img",
+                      "releaseInfo":  "2016"
+                  },
+                  {
+                      "id":  "tt2668134",
+                      "type":  "movie",
+                      "name":  "Capitão Harlock Pirata do Espaço",
+                      "poster":  "https://images.metahub.space/poster/medium/tt2668134/img",
+                      "releaseInfo":  "2013"
+                  },
+                  {
+                      "id":  "tt8108230",
+                      "type":  "movie",
+                      "name":  "Pokémon, o Filme: O Poder de Todos",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8108230/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt5776208",
+                      "type":  "movie",
+                      "name":  "Resident Evil: A Vingança",
+                      "poster":  "https://images.metahub.space/poster/medium/tt5776208/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt8176578",
+                      "type":  "movie",
+                      "name":  "Shiki Oriori - O Sabor da Juventude",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8176578/img",
+                      "releaseInfo":  "2018"
+                  },
+                  {
+                      "id":  "tt6595896",
+                      "type":  "movie",
+                      "name":  "Pokémon - O Filme: Eu Escolho Você!",
+                      "poster":  "https://images.metahub.space/poster/medium/tt6595896/img",
+                      "releaseInfo":  "2017"
+                  },
+                  {
+                      "id":  "tt4168022",
+                      "type":  "movie",
+                      "name":  "Yo-kai Watch: O Filme",
+                      "poster":  "https://images.metahub.space/poster/medium/tt4168022/img",
+                      "releaseInfo":  "2014"
+                  },
+                  {
+                      "id":  "tt8856470",
+                      "type":  "movie",
+                      "name":  "Pokémon: Mewtwo Contra-Ataca - Evolução",
+                      "poster":  "https://images.metahub.space/poster/medium/tt8856470/img",
+                      "releaseInfo":  "2019"
+                  }
+              ]
+}

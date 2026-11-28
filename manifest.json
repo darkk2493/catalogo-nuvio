@@ -1,0 +1,28 @@
+﻿{
+    "version":  "1.0.0",
+    "types":  [
+                  "series",
+                  "movie"
+              ],
+    "resources":  [
+                      "catalog"
+                  ],
+    "name":  "Animes e Filmes Dublados",
+    "description":  "CatÃ¡logo estÃ¡tico de animes e filmes dublados compatÃ­vel com Stremio e Nuvio",
+    "id":  "com.github.catalgonuvio.animesdublados",
+    "catalogs":  [
+                     {
+                         "name":  "SÃ©ries e Animes Dublados",
+                         "id":  "animes_dublados",
+                         "type":  "series"
+                     },
+                     {
+                         "name":  "Filmes de Animes Dublados",
+                         "id":  "filmes_anime_dublados",
+                         "type":  "movie"
+                     }
+                 ],
+    "idPrefixes":  [
+                       "tt"
+                   ]
+}
