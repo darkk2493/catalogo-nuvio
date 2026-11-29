@@ -1,0 +1,4019 @@
+[
+  {
+    "id": "275c60ab-e215-40a0-93cc-805583fad252",
+    "title": "Streaming",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "showAllTab": true,
+    "backdropImageUrl": null,
+    "folders": [
+      {
+        "id": "b605c2f6-91fd-4514-92f6-3960061f471e",
+        "title": "Netflix",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.netflix.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.netflix.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.netflix.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.netflix.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_netflix_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_netflix_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_netflix_top10_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_netflix_top10_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "fp_netflix_kids_top10_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "fp_netflix_kids_top10_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_latest_netflix_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_latest_netflix_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_netflix_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_netflix_toprated_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_netflix_originals_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_netflix_movies",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_netflix_series",
+            "genre": null
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_netflix_top10_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_netflix_top10_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "fp_netflix_kids_top10_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "fp_netflix_kids_top10_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_latest_netflix_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_latest_netflix_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_netflix_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_netflix_toprated_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_netflix_originals_series",
+            "genre": "None"
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.netflix.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.netflix.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "764f710a-8cf2-4ec9-90e9-5348195ff2c4",
+        "title": "Prime Video",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.prime_video.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.prime_video.focus.gif?v=7",
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.prime_video.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.prime_video.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_prime_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_prime_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_prime_top10_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_prime_top10_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_latest_prime_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_latest_prime_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_prime_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_prime_toprated_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_prime_originals_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_prime_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_prime_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_prime_top10_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_prime_top10_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_latest_prime_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_latest_prime_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_prime_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_prime_toprated_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_prime_originals_series",
+            "genre": "None"
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.prime_video.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.prime_video.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "28de9fec-3c61-4b0a-be9b-fb9e156c7926",
+        "title": "Disney+",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.disney_plus.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.disney_plus.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.disney_plus.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.disney_plus.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_disney_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_disney_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_disney_top10_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_disney_top10_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_latest_disney_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_latest_disney_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_disney_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_disney_toprated_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_disney_originals_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_disney_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_disney_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_disney_top10_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_disney_top10_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_latest_disney_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_latest_disney_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_disney_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_disney_toprated_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_disney_originals_series",
+            "genre": "None"
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.disney_plus.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.disney_plus.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "3b411e84-0aaa-435a-82b3-7c41f04e93bc",
+        "title": "HBO Max",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.hbo_max.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.hbo_max.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.hbo_max.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.hbo_max.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_hbo_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_hbo_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_hbo_top10_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_hbo_top10_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_latest_hbo_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_latest_hbo_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_hbo_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_hbo_toprated_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_hbo_originals_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_hbo_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_hbo_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_hbo_top10_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_hbo_top10_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_latest_hbo_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_latest_hbo_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_hbo_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_hbo_toprated_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_hbo_originals_series",
+            "genre": "None"
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.hbo_max.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.hbo_max.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "4a2b4d1f-67c2-4e90-abf9-10ea5be64cab",
+        "title": "Apple TV+",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.apple_tv_plus.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.apple_tv_plus.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.apple_tv_plus.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.apple_tv_plus.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_apple_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_apple_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_apple_top10_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_apple_top10_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_latest_apple_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_latest_apple_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_apple_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_apple_toprated_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_apple_originals_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_apple_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_apple_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_apple_top10_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_apple_top10_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_latest_apple_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_latest_apple_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_apple_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_apple_toprated_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_apple_originals_series",
+            "genre": "None"
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.apple_tv_plus.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.apple_tv_plus.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "80413ad5-1a72-49ab-9f34-1eaa71d5fe98",
+        "title": "Paramount+",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.paramount_plus.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.paramount_plus.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.paramount_plus.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.paramount_plus.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_paramount_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_paramount_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_paramount_top10_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_paramount_top10_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_latest_paramount_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_latest_paramount_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_paramount_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_paramount_toprated_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_paramount_originals_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_paramount_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_paramount_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_paramount_top10_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_paramount_top10_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_latest_paramount_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_latest_paramount_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_paramount_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_paramount_toprated_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_paramount_originals_series",
+            "genre": "None"
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.paramount_plus.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.paramount_plus.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "bb63c900-1124-43ad-bc05-6eae4f315be3",
+        "title": "Hulu",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.hulu.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.hulu.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.hulu.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.hulu.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_hulu_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_hulu_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "fp_hulu_top10_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "fp_hulu_top10_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_latest_hulu_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_latest_hulu_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_hulu_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_hulu_toprated_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_hulu_originals_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_hulu_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_hulu_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "fp_hulu_top10_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "fp_hulu_top10_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "snoak_latest_hulu_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "snoak_latest_hulu_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_hulu_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_hulu_toprated_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_hulu_originals_series",
+            "genre": "None"
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.hulu.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.hulu.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "2bf5475d-fc80-4c6f-8589-648031a344c7",
+        "title": "Peacock",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.peacock.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.peacock.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.peacock.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.peacock.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_peacock_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_peacock_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "fp_peacock_top10_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "kb_peacock_top50_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_peacock_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_peacock_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_peacock_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_peacock_toprated_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_peacock_originals_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_peacock_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_peacock_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "fp_peacock_top10_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "kb_peacock_top50_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_peacock_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_peacock_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_peacock_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_peacock_toprated_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_peacock_originals_series",
+            "genre": "None"
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.peacock.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.peacock.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "3c529083-9a35-4c17-85a5-2bedccd34c01",
+        "title": "Shudder",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.shudder.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.shudder.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.shudder.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.shudder.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_shudder_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_shudder_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "kb_shudder_top50",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_shudder_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_shudder_latest_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_shudder_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_shudder_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "kb_shudder_top50",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_shudder_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_shudder_latest_series",
+            "genre": "None"
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.shudder.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.shudder.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "92ff31fc-4fd2-4ba5-9d11-9e29457bf656",
+        "title": "Crunchyroll",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.crunchyroll.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.crunchyroll.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.crunchyroll.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.crunchyroll.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_crunchyroll_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_crunchyroll_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "kb_crunchyroll_top50_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_crunchyroll_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_crunchyroll_latest_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_crunchyroll_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_crunchyroll_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "kb_crunchyroll_top50_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_crunchyroll_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_crunchyroll_latest_series",
+            "genre": "None"
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.crunchyroll.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.crunchyroll.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "38a1b0d3-9415-4f00-a274-750dbbf5d670",
+        "title": "MGM+",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.mgm_plus.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.mgm_plus.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.mgm_plus.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.mgm_plus.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_mgm_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_mgm_latest_movies",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_mgm_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_mgm_latest_movies",
+            "genre": "None"
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.mgm_plus.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.mgm_plus.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "e7eb06e6-e692-453a-8727-9673518e070c",
+        "title": "Discovery+",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.discovery_plus.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.discovery_plus.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.discovery_plus.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.discovery_plus.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_discovery_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_discovery_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "fp_discovery_top10_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_discovery_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_discovery_latest_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_discovery_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_discovery_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "fp_discovery_top10_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "streaming_discovery_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "streaming_discovery_latest_series",
+            "genre": "None"
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.discovery_plus.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.discovery_plus.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      }
+    ]
+  },
+  {
+    "id": "c581e78e-86b2-4eaf-83de-1b402edf0914",
+    "title": "Gêneros",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "showAllTab": true,
+    "backdropImageUrl": null,
+    "folders": [
+      {
+        "id": "54e87bb0-96e5-4120-84bb-21a89fbdb60b",
+        "title": "Ação",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/acao.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.action.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_action_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_action_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_action_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_action_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_action_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_action_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_action_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_action_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_action_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_action_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_action_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_action_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "f53fea9a-7508-4670-a902-207ba7e19970",
+        "title": "Comédia",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/comedia.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.comedy.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_comedy_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_comedy_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_comedy_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_comedy_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_comedy_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_comedy_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_comedy_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_comedy_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_comedy_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_comedy_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_comedy_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_comedy_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "b24e6037-4007-4f45-8fb5-877744e94647",
+        "title": "Drama",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/drama.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.drama.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_drama_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_drama_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_drama_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_drama_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_drama_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_drama_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_drama_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_drama_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_drama_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_drama_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_drama_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_drama_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "3c1f0ece-fbc6-4fdb-b4a6-0ee0aea83a57",
+        "title": "Ficção Científica",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/ficcao-cientifica.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.sci_fi.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_scifi_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_scifi_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_scifi_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_scifi_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_scifi_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_scifi_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_scifi_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_scifi_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_scifi_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_scifi_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_scifi_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_scifi_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "ae46da7b-234f-45eb-bf36-2a1e52ce873e",
+        "title": "Terror",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/terror.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.horror.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_horror_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_horror_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_horror_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_horror_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_horror_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_horror_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_horror_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_horror_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_horror_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_horror_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_horror_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_horror_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "4dd7635e-991b-4dbc-a809-79cb94bbd584",
+        "title": "Policial",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/policial.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.crime.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_crime_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_crime_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_crime_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_crime_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_crime_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_crime_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_crime_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_crime_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_crime_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_crime_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_crime_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_crime_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "f3d88237-779b-4f94-b209-91966f549485",
+        "title": "Fantasia",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/fantasia.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.fantasy.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_fantasy_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_fantasy_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_fantasy_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_fantasy_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_fantasy_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_fantasy_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_fantasy_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_fantasy_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_fantasy_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_fantasy_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_fantasy_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_fantasy_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "fb566854-0c6b-407a-9c2d-26e04ac4dc70",
+        "title": "Mistério",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/misterio.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.mystery.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_mystery_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_mystery_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_mystery_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_mystery_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_mystery_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_mystery_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_mystery_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_mystery_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_mystery_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_mystery_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_mystery_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_mystery_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "6eca7881-2d89-42ab-a0ce-2948cb46e33d",
+        "title": "Romance",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/romance.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.romance.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_romance_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_romance_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_romance_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_romance_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_romance_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_romance_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_romance_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_romance_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_romance_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_romance_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_romance_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_romance_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "d5cdac33-34e6-4f45-99b2-17ac748cadcd",
+        "title": "Suspense",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/suspense.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.thrillers.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_thriller_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_thriller_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_thriller_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_thriller_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_thriller_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_thriller_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_thriller_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_thriller_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_thriller_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_thriller_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_thriller_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_thriller_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "5dde2b9f-10f4-41e6-b5ac-5a5c473f10d0",
+        "title": "Documentário",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/documentario.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.documentaries.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_documentary_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_documentary_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_documentary_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_documentary_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_documentary_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_documentary_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_documentary_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_documentary_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_documentary_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_documentary_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_documentary_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_documentary_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "6e51482d-8080-4ebc-b007-44a6b1fbeea6",
+        "title": "Animação",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/animacao.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.animated.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_animation_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_animation_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_animation_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_animation_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_animation_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_animation_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_animation_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_animation_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_animation_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_animation_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_animation_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_animation_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "2656cc22-260f-411d-a7f0-bc2876f15f5a",
+        "title": "Cinema de Bollywood",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/cinema-de-bollywood.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.bollywood.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_bollywood_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_bollywood_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_bollywood_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_bollywood_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_bollywood_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_bollywood_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_bollywood_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_bollywood_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_bollywood_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_bollywood_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_bollywood_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_bollywood_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "e92d2935-512f-4c26-aba6-0157dfa47f7f",
+        "title": "Faroeste",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/faroeste.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.westerns.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_westerns_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_westerns_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_westerns_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_westerns_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "d728795b-3c57-4483-a5de-13f5d1b57572",
+        "title": "Esportes",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/esportes.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.sports.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_sports_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_sports_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_sports_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_sports_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "f019863a-3e37-42ee-8271-0cc4cfa8b2b3",
+        "title": "Música",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/musica.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.musicals.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_musicals_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_musicals_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_musicals_toprated_movies",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_musicals_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_musicals_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_musicals_toprated_movies",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "4cf92a4c-4d21-4f54-a1cf-939cb4d5e093",
+        "title": "Doramas",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/doramas.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.k_drama.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_kdrama_popular_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_kdrama_latest_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_kdrama_popular_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_kdrama_latest_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "fefd6908-0870-4c2d-94d8-015a0bfe9426",
+        "title": "Animes",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/animes.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.anime.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_anime_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_anime_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_anime_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_anime_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "1763a32a-5369-4c3c-bb2d-bfd6c57d1067",
+        "title": "Espionagem",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/espionagem.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.spy.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_spy_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_spy_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_spy_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_spy_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "1f6df126-cf08-4937-bdb5-08d335c89435",
+        "title": "Guerra",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/guerra.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.war.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_war_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_war_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_war_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_war_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "ae5cec26-7eb6-4e2f-aa35-74effa49d58a",
+        "title": "Aventura",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/aventura.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.adventure.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_adventure_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_adventure_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_adventure_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_adventure_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_adventure_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_adventure_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_adventure_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_adventure_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_adventure_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_adventure_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_adventure_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_adventure_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "70468eea-d06c-4462-b912-c72a8af42c26",
+        "title": "Família",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/familia.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.family.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_family_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_family_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_family_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_family_latest_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_family_toprated_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_family_toprated_series",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_family_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_family_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_family_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_family_latest_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_family_toprated_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_family_toprated_series",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "b868f5fd-a936-4ae7-a915-7ba6a4a9cd6f",
+        "title": "História",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/historia.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.history.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_history_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_limited_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_history_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_history_toprated_movies",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_history_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_limited_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_history_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_history_toprated_movies",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "ae46436b-e780-4912-a8a3-380553e37a8d",
+        "title": "Comédia Romântica",
+        "hideTitle": true,
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/comedia-romantica.jpg",
+        "coverEmoji": null,
+        "focusGifUrl": null,
+        "focusGifEnabled": false,
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/default/genres.romantic_comedy.logo.webp?v=7",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_romantic_comedy_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_romantic_comedy_series",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_romantic_comedy_latest_movies",
+            "genre": null
+          },
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_romantic_comedy_toprated_movies",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_romantic_comedy_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "series",
+            "catalogId": "genre_romantic_comedy_series",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_romantic_comedy_latest_movies",
+            "genre": "None"
+          },
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "genre_romantic_comedy_toprated_movies",
+            "genre": "None"
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      }
+    ]
+  },
+  {
+    "id": "5fe97cdb-b9bd-4059-84af-9f770471fbec",
+    "title": "Estúdios",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "viewMode": "FOLLOW_LAYOUT",
+    "showAllTab": true,
+    "backdropImageUrl": null,
+    "folders": [
+      {
+        "id": "d5e40abd-a8e3-4c43-8dbc-82e846721fb8",
+        "title": "Marvel Studios",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/studios.marvel.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/studios.marvel.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/studios.marvel.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/studios.marvel.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "studio_marvel_movies",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "studio_marvel_movies",
+            "genre": "None"
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/studios.marvel.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/studios.marvel.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "4b35a5a4-fba6-43e8-bb79-39e473477676",
+        "title": "DC",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/studios.dc.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/studios.dc.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/studios.dc.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/studios.dc.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "studio_dcu_movies",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "studio_dcu_movies",
+            "genre": null
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/studios.dc.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/studios.dc.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "9869ec3f-b575-407a-b365-64406d6126b1",
+        "title": "Warner Bros.",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/studios.warner_bros.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/studios.warner_bros.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/studios.warner_bros.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/studios.warner_bros.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "studio_warner_toprated_movies",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "studio_warner_toprated_movies",
+            "genre": null
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/studios.warner_bros.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/studios.warner_bros.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "cd9fda83-fbe0-4af4-a30e-46c7e68687a7",
+        "title": "Universal Pictures",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/studios.universal.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/studios.universal.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/studios.universal.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/studios.universal.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "studio_universal_toprated_movies",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "studio_universal_toprated_movies",
+            "genre": null
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/studios.universal.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/studios.universal.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "486051c9-92af-4f97-99c0-64b467ad212b",
+        "title": "Paramount Pictures",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/studios.paramount.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/studios.paramount.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/studios.paramount.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/studios.paramount.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "studio_paramount_toprated_movies",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "studio_paramount_toprated_movies",
+            "genre": null
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/studios.paramount.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/studios.paramount.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "4e13e3e6-4a0d-4979-abae-f6d2bac1defa",
+        "title": "20th Century",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/studios.twentieth_century.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/studios.twentieth_century.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/studios.twentieth_century.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/studios.twentieth_century.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "studio_20th_century_toprated_movies",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "studio_20th_century_toprated_movies",
+            "genre": null
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/studios.twentieth_century.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/studios.twentieth_century.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      },
+      {
+        "id": "9bb429a5-395f-4418-8d69-7d41fbaa5241",
+        "title": "Disney Animation",
+        "hideTitle": true,
+        "coverImageUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.disney_plus.webp?v=7",
+        "coverEmoji": null,
+        "focusGifUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.disney_plus.focus.gif?v=7",
+        "focusGifEnabled": true,
+        "heroBackdropUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.disney_plus.backdrop.webp?v=7",
+        "heroVideoUrl": null,
+        "titleLogoUrl": "https://cdn.xperience-app.com/covers/logomark/streaming_services.disney_plus.logo.webp?v=10",
+        "tileShape": "LANDSCAPE",
+        "catalogSources": [
+          {
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "studio_disney_animated_latest_movies",
+            "genre": null
+          }
+        ],
+        "sources": [
+          {
+            "provider": "addon",
+            "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+            "type": "movie",
+            "catalogId": "studio_disney_animated_latest_movies",
+            "genre": null
+          }
+        ],
+        "focusVideoUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.disney_plus.focus.mp4?v=7",
+        "focusVideoWebmUrl": "https://cdn.xperience-app.com/covers/default/streaming_services.disney_plus.focus.webm?v=7",
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637"
+      }
+    ]
+  },
+  {
+    "id": "vital-2-franquias",
+    "title": "Franquias e Sagas",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "folders": [
+      {
+        "id": "vital-2-saga-10",
+        "title": "Star Wars",
+        "coverImageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fbackground%2Fmedium%2Ftt0076759%2Fimg&w=800&h=450&fit=cover&output=webp&q=88",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "catalogSources": [],
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "COLLECTION",
+            "title": "Star Wars",
+            "tmdbId": 10,
+            "mediaType": "MOVIE",
+            "sortBy": "release_date.asc",
+            "filters": {}
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "vital-2-saga-1241",
+        "title": "Harry Potter",
+        "coverImageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fbackground%2Fmedium%2Ftt0241527%2Fimg&w=800&h=450&fit=cover&output=webp&q=88",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "catalogSources": [],
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "COLLECTION",
+            "title": "Harry Potter",
+            "tmdbId": 1241,
+            "mediaType": "MOVIE",
+            "sortBy": "release_date.asc",
+            "filters": {}
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "vital-2-saga-119",
+        "title": "O Senhor dos Anéis",
+        "coverImageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fbackground%2Fmedium%2Ftt0167260%2Fimg&w=800&h=450&fit=cover&output=webp&q=88",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "catalogSources": [],
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "COLLECTION",
+            "title": "O Senhor dos Anéis",
+            "tmdbId": 119,
+            "mediaType": "MOVIE",
+            "sortBy": "release_date.asc",
+            "filters": {}
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "vital-2-saga-9485",
+        "title": "Velozes e Furiosos",
+        "coverImageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fbackground%2Fmedium%2Ftt0232500%2Fimg&w=800&h=450&fit=cover&output=webp&q=88",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "catalogSources": [],
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "COLLECTION",
+            "title": "Velozes e Furiosos",
+            "tmdbId": 9485,
+            "mediaType": "MOVIE",
+            "sortBy": "release_date.asc",
+            "filters": {}
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "vital-2-saga-10194",
+        "title": "Toy Story",
+        "coverImageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fbackground%2Fmedium%2Ftt0114709%2Fimg&w=800&h=450&fit=cover&output=webp&q=88",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "catalogSources": [],
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "COLLECTION",
+            "title": "Toy Story",
+            "tmdbId": 10194,
+            "mediaType": "MOVIE",
+            "sortBy": "release_date.asc",
+            "filters": {}
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "vital-2-saga-328",
+        "title": "Jurassic Park",
+        "coverImageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fbackground%2Fmedium%2Ftt0107290%2Fimg&w=800&h=450&fit=cover&output=webp&q=88",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "catalogSources": [],
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "COLLECTION",
+            "title": "Jurassic Park",
+            "tmdbId": 328,
+            "mediaType": "MOVIE",
+            "sortBy": "release_date.asc",
+            "filters": {}
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "vital-2-saga-87359",
+        "title": "Missão: Impossível",
+        "coverImageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fbackground%2Fmedium%2Ftt0117060%2Fimg&w=800&h=450&fit=cover&output=webp&q=88",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "catalogSources": [],
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "COLLECTION",
+            "title": "Missão: Impossível",
+            "tmdbId": 87359,
+            "mediaType": "MOVIE",
+            "sortBy": "release_date.asc",
+            "filters": {}
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "vital-2-saga-295",
+        "title": "Piratas do Caribe",
+        "coverImageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fbackground%2Fmedium%2Ftt0325980%2Fimg&w=800&h=450&fit=cover&output=webp&q=88",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "catalogSources": [],
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "COLLECTION",
+            "title": "Piratas do Caribe",
+            "tmdbId": 295,
+            "mediaType": "MOVIE",
+            "sortBy": "release_date.asc",
+            "filters": {}
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      }
+    ]
+  },
+  {
+    "id": "vital-2-classicos",
+    "title": "Filmes Antigos / Clássicos",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "folders": [
+      {
+        "id": "vital-2-classicos-1980",
+        "title": "Clássicos dos anos 80",
+        "coverImageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fbackground%2Fmedium%2Ftt0088763%2Fimg&w=800&h=450&fit=cover&output=webp&q=88",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "catalogSources": [],
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Clássicos dos anos 80",
+            "mediaType": "MOVIE",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "releaseDateGte": "1980-01-01",
+              "releaseDateLte": "1989-12-31",
+              "voteCountGte": 150
+            }
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "vital-2-classicos-1990",
+        "title": "Clássicos dos anos 90",
+        "coverImageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fbackground%2Fmedium%2Ftt0133093%2Fimg&w=800&h=450&fit=cover&output=webp&q=88",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "catalogSources": [],
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Clássicos dos anos 90",
+            "mediaType": "MOVIE",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "releaseDateGte": "1990-01-01",
+              "releaseDateLte": "1999-12-31",
+              "voteCountGte": 150
+            }
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      },
+      {
+        "id": "vital-2-classicos-2000",
+        "title": "Clássicos dos anos 2000",
+        "coverImageUrl": "https://wsrv.nl/?url=https%3A%2F%2Fimages.metahub.space%2Fbackground%2Fmedium%2Ftt0468569%2Fimg&w=800&h=450&fit=cover&output=webp&q=88",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": false,
+        "focusGifEnabled": false,
+        "catalogSources": [],
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Clássicos dos anos 2000",
+            "mediaType": "MOVIE",
+            "sortBy": "vote_count.desc",
+            "filters": {
+              "releaseDateGte": "2000-01-01",
+              "releaseDateLte": "2009-12-31",
+              "voteCountGte": 150
+            }
+          }
+        ],
+        "provider": "addon",
+        "addonId": "app.xperience.754988b5-db2b-4a41-b472-c2190990c637",
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroBackdropUrl": "https://image.tmdb.org/t/p/original/tmdb.org"
+      }
+    ]
+  },
+  {
+    "id": "d240f236-2ec5-5983-aecd-38bf55d3fa35",
+    "title": "Séries Antigas (até 2012)",
+    "pinToTop": true,
+    "focusGlowEnabled": true,
+    "viewMode": "TABBED_GRID",
+    "showAllTab": true,
+    "folders": [
+      {
+        "id": "ea9a492b-a785-5e1b-98bb-4552b5526b08",
+        "title": "Séries Antigas (até 2012)",
+        "coverImageUrl": "https://raw.githubusercontent.com/darkk2493/catalogo-nuvio/main/covers/series-antigas-2012.jpg",
+        "tileShape": "LANDSCAPE",
+        "hideTitle": true,
+        "focusGifEnabled": false,
+        "catalogSources": [],
+        "sources": [
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Séries Antigas - Populares",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "firstAirDateLte": "2012-12-31"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Séries Antigas - Mais Bem Avaliadas",
+            "mediaType": "TV",
+            "sortBy": "vote_average.desc",
+            "filters": {
+              "firstAirDateLte": "2012-12-31",
+              "voteCountGte": 150
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Séries Antigas - Comédia",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "firstAirDateLte": "2012-12-31",
+              "withGenres": "35"
+            }
+          },
+          {
+            "provider": "tmdb",
+            "tmdbSourceType": "DISCOVER",
+            "title": "Séries Antigas - Ação e Drama",
+            "mediaType": "TV",
+            "sortBy": "popularity.desc",
+            "filters": {
+              "firstAirDateLte": "2012-12-31",
+              "withGenres": "10759,18"
+            }
+          }
+        ],
+        "provider": "addon",
+        "addonId": null,
+        "backdropImageUrl": "https://image.tmdb.org/t/p/original/tmdb.org",
+        "heroBackdropUrl": null
+      }
+    ],
+    "backdropImageUrl": null
+  }
+]
